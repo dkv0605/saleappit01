@@ -1,0 +1,21 @@
+    {% extends 'layout/base.html' %}
+    {% block title %}Dang nhap{% endblock %}
+
+    {% block content %}
+    <h1 class="text text-center text-info p-2">Dang nhap nguoi dung</h1>
+            <form>
+                <div class="form-floating mb-3 mt-3">
+                    <input type="text" class="form-control" id="username" placeholder="Ten dang nhap" name="username">
+                    <label for="username">Ten dang nhap</label>
+                </div>
+                <div class="form-floating mb-3 mt-3">
+                    <input type="text" class="form-control" id="password" placeholder="Mat khau" name="password">
+                    <label for="password">Mat khau</label>
+                </div>
+                <div class="form-floating mb-3 mt-3">
+                    <button class="btn btn-success">Dang nhap</button>
+                </div>
+    {% endblock %}
+
+
+
